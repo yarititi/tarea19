@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cliente Reddit - Carriles Personalizables</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div>
+                <h1><i class="fab fa-reddit-alien"></i> Cliente Reddit</h1>
+                <p class="subtitle">Visualiza múltiples subreddits en carriles personalizables</p>
+            </div>
+        </header>
+
+        <div class="add-lane-container">
+            <div class="input-group">
+                <input type="text" id="subredditInput" placeholder="Introduce un nombre de subreddit (ej: learnprogramming)" autocomplete="off">
+                <button id="addLaneBtn">Añadir Carril</button>
+            </div>
+            <p style="margin-top: 10px; font-size: 0.9rem; color: #818384;">Los carriles se guardarán automáticamente en tu navegador</p>
+        </div>
+
+        <div id="lanesContainer" class="lanes-container">
+            <!-- Los carriles se agregarán aquí dinámicamente -->
+        </div>
+
+        <footer>
+            <p>Proyecto 19: Cliente Reddit con Carriles Personalizables | Usa el feed JSON de Reddit</p>
+        </footer>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
